@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "word",
+  "moduleName": "ことばのたね",
+  "version": "0.1.0",
+  "publication": "local-preview",
+  "activities": [
+    {
+      "skillId": "word.picture",
+      "activityId": "word.picture.play",
+      "title": "えをみて ことばをえらぶ",
+      "levelMin": 1,
+      "levelMax": 2,
+      "generated": true,
+      "realActivity": "家にある物の名前を、指さしながら話そう。"
+    },
+    {
+      "skillId": "word.chain",
+      "activityId": "word.chain.play",
+      "title": "えしりとり",
+      "levelMin": 2,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "絵カードを使って、最後の音から次の言葉を探そう。"
+    },
+    {
+      "skillId": "word.opposite",
+      "activityId": "word.opposite.play",
+      "title": "はんたいのことば",
+      "levelMin": 2,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "長い物と短い物を並べて、反対の言葉を探そう。"
+    },
+    {
+      "skillId": "word.group",
+      "activityId": "word.group.play",
+      "title": "なかまのことば",
+      "levelMin": 2,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "食べ物・動物・道具のカードを仲間に分けよう。"
+    },
+    {
+      "skillId": "word.sound",
+      "activityId": "word.sound.play",
+      "title": "ことばの おと",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "言葉をゆっくり言いながら、音のまとまりを手拍子しよう。"
+    },
+    {
+      "skillId": "word.listen",
+      "activityId": "word.listen.play",
+      "title": "よくきいて えらぼう",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "「赤い紙を取ってから箱に入れて」など、短いお願いを交代で伝えよう。"
+    },
+    {
+      "skillId": "word.story",
+      "activityId": "word.story.play",
+      "title": "おはなしをつなごう",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "今日あったことを絵にして、順に話そう。"
+    },
+    {
+      "skillId": "word.kana",
+      "activityId": "word.kana.play",
+      "title": "ひらがなとなかよし",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "身の回りの文字を探し、どんな音か一緒に読もう。"
+    }
+  ]
+}

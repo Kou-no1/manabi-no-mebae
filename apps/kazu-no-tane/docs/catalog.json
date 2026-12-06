@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "kazu",
+  "moduleName": "かずのたね",
+  "series": "まなびのめばえ",
+  "status": "bundled-preview",
+  "version": "1.2.1",
+  "candidateUrl": "https://manabitane.jp/kazu-no-tane/",
+  "published": false,
+  "storageKey": "manabitane-mebae-kazu-v1",
+  "launchPath": "./",
+  "activities": [
+    {
+      "activityId": "kazu.dice.solo.play",
+      "skillId": "kazu.dice.solo",
+      "menuId": "kazu.dice",
+      "title": "ひとりでサイコロ",
+      "levels": [
+        1
+      ],
+      "nextSkillId": "kazu.match",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.sum.play",
+      "skillId": "kazu.dice.sum",
+      "menuId": "kazu.dice",
+      "title": "おやこで ころころ",
+      "levels": [
+        3
+      ],
+      "nextSkillId": "kazu.compose",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.compare.play",
+      "skillId": "kazu.dice.compare",
+      "menuId": "kazu.dice",
+      "title": "どっちがおおい？",
+      "levels": [
+        2
+      ],
+      "nextSkillId": "kazu.compare",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.complement.play",
+      "skillId": "kazu.dice.complement",
+      "menuId": "kazu.dice",
+      "title": "あといくつ？",
+      "levels": [
+        4
+      ],
+      "nextSkillId": "kazu.compose",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.twelve.play",
+      "skillId": "kazu.dice.twelve",
+      "menuId": "kazu.dice",
+      "title": "12をつくろう",
+      "levels": [
+        4
+      ],
+      "nextSkillId": "kazu.dice.free12",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.free12.play",
+      "skillId": "kazu.dice.free12",
+      "menuId": "kazu.dice",
+      "title": "じゆうに12をつくろう",
+      "levels": [
+        5
+      ],
+      "nextSkillId": "kazu.dice.hidden",
+      "hasRealActivity": true,
+      "generated": false,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.count.play",
+      "skillId": "kazu.count",
+      "menuId": "kazu.count",
+      "title": "いくつある？",
+      "levels": [
+        1,
+        2
+      ],
+      "nextSkillId": "kazu.match",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.match.play",
+      "skillId": "kazu.match",
+      "menuId": "kazu.match",
+      "title": "おなじかずをみつけよう",
+      "levels": [
+        1,
+        2
+      ],
+      "nextSkillId": "kazu.compare",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.compare.play",
+      "skillId": "kazu.compare",
+      "menuId": "kazu.compare",
+      "title": "どっちがおおい？",
+      "levels": [
+        2
+      ],
+      "nextSkillId": "kazu.compose",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.compose.play",
+      "skillId": "kazu.compose",
+      "menuId": "kazu.compose",
+      "title": "いくつといくつ？",
+      "levels": [
+        3,
+        4
+      ],
+      "nextSkillId": "kazu.change",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.change.play",
+      "skillId": "kazu.change",
+      "menuId": "kazu.change",
+      "title": "ふえた？へった？",
+      "levels": [
+        3,
+        5
+      ],
+      "nextSkillId": "kazu.dice.hidden",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.share.play",
+      "skillId": "kazu.share",
+      "menuId": "kazu.share",
+      "title": "おかしをわけよう",
+      "levels": [
+        3,
+        4
+      ],
+      "nextSkillId": "kazu.shop",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.shop.play",
+      "skillId": "kazu.shop",
+      "menuId": "kazu.shop",
+      "title": "おかいものごっこ",
+      "levels": [
+        4,
+        5
+      ],
+      "nextSkillId": "kazu.compose",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.board.play",
+      "skillId": "kazu.dice.board",
+      "menuId": "kazu.dice",
+      "title": "サイコロすごろく",
+      "levels": [
+        3
+      ],
+      "nextSkillId": "kazu.dice.hidden",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    },
+    {
+      "activityId": "kazu.dice.hidden.play",
+      "skillId": "kazu.dice.hidden",
+      "menuId": "kazu.dice",
+      "title": "かくれたかず",
+      "levels": [
+        4
+      ],
+      "nextSkillId": "kazu.dice.complement",
+      "hasRealActivity": true,
+      "generated": true,
+      "fixedExamples": 1
+    }
+  ]
+}

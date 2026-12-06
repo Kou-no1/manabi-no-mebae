@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "logic",
+  "moduleName": "ひらめきのたね",
+  "version": "0.1.0",
+  "publication": "local-preview",
+  "activities": [
+    {
+      "skillId": "logic.odd",
+      "activityId": "logic.odd.play",
+      "title": "なかまはずれ",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "仲間分けの理由を話そう。違う理由も歓迎しよう。"
+    },
+    {
+      "skillId": "logic.pattern",
+      "activityId": "logic.pattern.play",
+      "title": "つぎはなに？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "積み木を繰り返し並べ、次を予想しよう。"
+    },
+    {
+      "skillId": "logic.imageMemory",
+      "activityId": "logic.imageMemory.play",
+      "title": "なにがあった？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "大きな物をトレイに置き、隠したあとに思い出そう。"
+    },
+    {
+      "skillId": "logic.placeMemory",
+      "activityId": "logic.placeMemory.play",
+      "title": "どこにあった？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "カードを並べ、置いた場所を思い出そう。"
+    },
+    {
+      "skillId": "logic.conditionMaze",
+      "activityId": "logic.conditionMaze.play",
+      "title": "やくそくめいろ",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "通る目印を決めて、紙の迷路で遊ぼう。"
+    },
+    {
+      "skillId": "logic.order",
+      "activityId": "logic.order.play",
+      "title": "だれがどこ？",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "ぬいぐるみを並べ、前後の約束を一緒に決めよう。"
+    },
+    {
+      "skillId": "logic.replace",
+      "activityId": "logic.replace.play",
+      "title": "しるしのきまり",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "絵を決めた記号に置き換えて、ひみつの手紙を作ろう。"
+    },
+    {
+      "skillId": "logic.diff",
+      "activityId": "logic.diff.play",
+      "title": "ちがいをみつけよう",
+      "levelMin": 1,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "積み木の配置を一つ変えて、違いを探そう。"
+    }
+  ]
+}

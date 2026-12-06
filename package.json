@@ -1,0 +1,10 @@
+{
+  "name": "manabi-no-mebae",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/core.test.cjs",
+    "serve": "python -m http.server 8000",
+    "release:check": "python3 tools/prepare_site.py && python3 tools/check_http.py"
+  }
+}

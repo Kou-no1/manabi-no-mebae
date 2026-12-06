@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "measure",
+  "moduleName": "くらべるたね",
+  "version": "1.0.0",
+  "status": "local-preview",
+  "phase": "2D",
+  "activities": [
+    {
+      "skillId": "measure.size",
+      "activityId": "measure.size.play",
+      "name": "おおきいのはどっち？",
+      "levels": [
+        1,
+        2
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.length",
+      "activityId": "measure.length.play",
+      "name": "ながさくらべ",
+      "levels": [
+        2,
+        3
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.order",
+      "activityId": "measure.order.play",
+      "name": "じゅんばんにならべよう",
+      "levels": [
+        2,
+        3
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.weight",
+      "activityId": "measure.weight.play",
+      "name": "おもさくらべ",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.balance",
+      "activityId": "measure.balance.play",
+      "name": "てんびん・シーソー",
+      "levels": [
+        3,
+        4,
+        5
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.capacity",
+      "activityId": "measure.capacity.play",
+      "name": "みずをくらべよう",
+      "levels": [
+        3,
+        4
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "measure.conserve",
+      "activityId": "measure.conserve.play",
+      "name": "かたちがかわっても？",
+      "levels": [
+        4,
+        5
+      ],
+      "generated": true,
+      "fixedExamples": 1,
+      "hasRealActivity": true
+    }
+  ],
+  "plannedSkills": []
+}

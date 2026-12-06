@@ -1,0 +1,16 @@
+{
+  "baseUrl": null,
+  "simulationUrl": "https://release-check.invalid/manabi-no-mebae/",
+  "indexing": "noindex candidate; not access control",
+  "counts": {
+    "html": 10,
+    "htmlReferences": 90,
+    "manifests": 9,
+    "pngIcons": 18,
+    "workers": 9,
+    "cacheReferences": 268,
+    "catalogActivities": 69
+  },
+  "files": 138,
+  "bytes": 6676680
+}

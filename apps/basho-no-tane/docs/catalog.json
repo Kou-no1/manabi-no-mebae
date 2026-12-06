@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "space",
+  "moduleName": "ばしょのたね",
+  "version": "0.1.0",
+  "publication": "local-preview",
+  "activities": [
+    {
+      "skillId": "space.lr",
+      "activityId": "space.lr.play",
+      "title": "みぎ・ひだり",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "ぬいぐるみと同じ向きに立って、右手を見せ合おう。"
+    },
+    {
+      "skillId": "space.position",
+      "activityId": "space.position.play",
+      "title": "うえ・した・まえ・うしろ",
+      "levelMin": 1,
+      "levelMax": 2,
+      "generated": true,
+      "realActivity": "箱とぬいぐるみを用意して、場所を言葉で伝え合おう。"
+    },
+    {
+      "skillId": "space.maze",
+      "activityId": "space.maze.play",
+      "title": "どうぶつのめいろ",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "紙に道を描き、大きな積み木のコマを動かそう。"
+    },
+    {
+      "skillId": "space.map",
+      "activityId": "space.map.play",
+      "title": "ちいさなちず",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "部屋の安全な場所に目印を置き、地図ごっこをしよう。"
+    },
+    {
+      "skillId": "space.rotate",
+      "activityId": "space.rotate.play",
+      "title": "くるっとまわそう",
+      "levelMin": 3,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "紙の形を90度ずつ回して見比べよう。"
+    },
+    {
+      "skillId": "space.reflect",
+      "activityId": "space.reflect.play",
+      "title": "かがみのなか",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "紙を折り、左右の同じ場所に印をつけよう。"
+    },
+    {
+      "skillId": "space.view",
+      "activityId": "space.view.play",
+      "title": "どこからみたの？",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "積み木を前・右・上から眺めてみよう。"
+    },
+    {
+      "skillId": "space.memory",
+      "activityId": "space.memory.play",
+      "title": "どこにあった？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "大きなカードを机に並べ、位置を覚えてから隠そう。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+actual dice answer -> local profile link -> parent summary -> imported JSON -> sibling isolation: passed
+かずのたね direct launches passed: 15
+くらべるたね direct launches passed: 7
+かたちのたね direct launches passed: 8
+ばしょのたね direct launches passed: 8
+ことばのたね direct launches passed: 8
+ひらめきのたね direct launches passed: 8
+くらしのたね direct launches passed: 8
+てしごとのたね direct launches passed: 7
+320px: 13 portal views passed
+360px: 13 portal views passed
+390px: 13 portal views passed
+430px: 13 portal views passed
+669px: 13 portal views passed
+768px: 13 portal views passed
+1200px: 13 portal views passed
+69 direct activity routes, 91 viewport/view combinations, keyboard and UI flows: passed

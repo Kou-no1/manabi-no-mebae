@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: 62メニュー69活動・全リンクのID・関連と前段階が整合
+ok 1 - 62メニュー69活動・全リンクのID・関連と前段階が整合
+  ---
+  duration_ms: 1.554891
+  type: 'test'
+  ...
+# Subtest: 初回の閲覧で記録を書き込まない
+ok 2 - 初回の閲覧で記録を書き込まない
+  ---
+  duration_ms: 1.220267
+  type: 'test'
+  ...
+# Subtest: 名前で自動結合せずプロフィールIDを明示的に選択
+ok 3 - 名前で自動結合せずプロフィールIDを明示的に選択
+  ---
+  duration_ms: 2.504261
+  type: 'test'
+  ...
+# Subtest: 同一領域IDの二重連携を防ぐ
+ok 4 - 同一領域IDの二重連携を防ぐ
+  ---
+  duration_ms: 1.171855
+  type: 'test'
+  ...
+# Subtest: 連携なしと学習ゼロを区別
+ok 5 - 連携なしと学習ゼロを区別
+  ---
+  duration_ms: 0.481645
+  type: 'test'
+  ...
+# Subtest: 連携先が消えても原本の上書き・名前照合をしない
+ok 6 - 連携先が消えても原本の上書き・名前照合をしない
+  ---
+  duration_ms: 0.503708
+  type: 'test'
+  ...
+# Subtest: 8領域の交換JSONを読み込める
+ok 7 - 8領域の交換JSONを読み込める
+  ---
+  duration_ms: 0.274183
+  type: 'test'
+  ...
+# Subtest: 別領域・未来版・負数・重複スキル・未知IDは拒否
+ok 8 - 別領域・未来版・負数・重複スキル・未知IDは拒否
+  ---
+  duration_ms: 0.396457
+  type: 'test'
+  ...
+# Subtest: 交換JSONは累計の閲覧用、同じファイル再取り込みで加算しない
+ok 9 - 交換JSONは累計の閲覧用、同じファイル再取り込みで加算しない
+  ---
+  duration_ms: 0.540453
+  type: 'test'
+  ...
+# Subtest: 別人のJSON・古いJSON・ライブ記録の上書きは拒否
+ok 10 - 別人のJSON・古いJSON・ライブ記録の上書きは拒否
+  ---
+  duration_ms: 0.635397
+  type: 'test'
+  ...
+# Subtest: 期間内の試行・自力・ヒント後・スキップを別々に集計
+ok 11 - 期間内の試行・自力・ヒント後・スキップを別々に集計
+  ---
+  duration_ms: 0.487084
+  type: 'test'
+  ...
+# Subtest: 原本の破損・未知版・保存拒否は未連携と区別し書き込まない
+ok 12 - 原本の破損・未知版・保存拒否は未連携と区別し書き込まない
+  ---
+  duration_ms: 0.266952
+  type: 'test'
+  ...
+# Subtest: ポータル破損保護と未来版保護
+ok 13 - ポータル破損保護と未来版保護
+  ---
+  duration_ms: 0.188033
+  type: 'test'
+  ...
+# Subtest: 保存拒否はメモリの状態を成功扱いせず再試行可能
+ok 14 - 保存拒否はメモリの状態を成功扱いせず再試行可能
+  ---
+  duration_ms: 0.249746
+  type: 'test'
+  ...
+# Subtest: 別タブ競合で上書きしない
+ok 15 - 別タブ競合で上書きしない
+  ---
+  duration_ms: 0.173621
+  type: 'test'
+  ...
+# Subtest: 復元前バックアップ・領域の原本保護
+ok 16 - 復元前バックアップ・領域の原本保護
+  ---
+  duration_ms: 0.309836
+  type: 'test'
+  ...
+# Subtest: お気に入りと最近の遊びがプロフィール別
+ok 17 - お気に入りと最近の遊びがプロフィール別
+  ---
+  duration_ms: 0.287473
+  type: 'test'
+  ...
+# Subtest: おすすめは実際のカタログを参照し、未学習でも自由選択
+ok 18 - おすすめは実際のカタログを参照し、未学習でも自由選択
+  ---
+  duration_ms: 0.369276
+  type: 'test'
+  ...
+# Subtest: PWA全ファイル存在・キャッシュはポータルと8領域のスコープ別
+ok 19 - PWA全ファイル存在・キャッシュはポータルと8領域のスコープ別
+  ---
+  duration_ms: 39.572337
+  type: 'test'
+  ...
+# Subtest: SW: パラメータ付きアプリ起動は正規URLのキャッシュ、別サイトには介入しない
+ok 20 - SW: パラメータ付きアプリ起動は正規URLのキャッシュ、別サイトには介入しない
+  ---
+  duration_ms: 1.940001
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 112.692898

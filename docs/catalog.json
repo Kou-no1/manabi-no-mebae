@@ -1,0 +1,1542 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0",
+  "publication": "local-release-candidate",
+  "modules": [
+    {
+      "id": "kazu",
+      "slug": "kazu-no-tane",
+      "name": "かずのたね",
+      "animal": "こぐま",
+      "subject": "数・数量",
+      "description": "かぞえて、あわせて、わけてみよう。",
+      "pale": "#fff0bd",
+      "accent": "#99611f",
+      "number": 1,
+      "version": "1.2.1",
+      "storageKey": "manabitane-mebae-kazu-v1",
+      "launchPath": "apps/kazu-no-tane/index.html",
+      "cover": "assets/kazu.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "kazu.dice.solo",
+          "activityId": "kazu.dice.solo.play",
+          "menuId": "kazu.dice",
+          "title": "ひとりでサイコロ",
+          "levels": [
+            1
+          ],
+          "route": "solo",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "サイコロを振り、出た目と同じ数の大きな積み木を並べる。",
+          "nextSkillId": "kazu.count",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どこから数えようか？」"
+        },
+        {
+          "skillId": "kazu.dice.sum",
+          "activityId": "kazu.dice.sum.play",
+          "menuId": "kazu.dice",
+          "title": "おやこで ころころ",
+          "levels": [
+            3
+          ],
+          "route": "sum",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "親子で1個ずつサイコロを振り、出目と同じ数の積み木を並べて合わせる。",
+          "nextSkillId": "kazu.compose",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「ふたつを合わせるとどうなる？」"
+        },
+        {
+          "skillId": "kazu.dice.compare",
+          "activityId": "kazu.dice.compare.play",
+          "menuId": "kazu.dice",
+          "title": "どっちがおおい？",
+          "levels": [
+            2
+          ],
+          "route": "diceCompare",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "出目と同じ数の積み木を2列に並べ、1対1で対応させる。",
+          "nextSkillId": "kazu.compare",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「余っているのはどちら？」"
+        },
+        {
+          "skillId": "kazu.dice.complement",
+          "activityId": "kazu.dice.complement.play",
+          "menuId": "kazu.dice",
+          "title": "あといくつ？",
+          "levels": [
+            4
+          ],
+          "route": "target",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙に7つの丸を描き、一部を大きな積み木で埋める。",
+          "nextSkillId": "kazu.compose",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.hidden"
+          ],
+          "voicePrompt": "「空いているところはあといくつ？」"
+        },
+        {
+          "skillId": "kazu.dice.twelve",
+          "activityId": "kazu.dice.twelve.play",
+          "menuId": "kazu.dice",
+          "title": "12をつくろう",
+          "levels": [
+            4
+          ],
+          "route": "twelve",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "3個のサイコロで12になる組み合わせを探す。",
+          "nextSkillId": "kazu.dice.free12",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「順番を変えたらどうなる？」"
+        },
+        {
+          "skillId": "kazu.dice.free12",
+          "activityId": "kazu.dice.free12.play",
+          "menuId": "kazu.dice",
+          "title": "じゆうに12をつくろう",
+          "levels": [
+            5
+          ],
+          "route": "free12",
+          "generated": false,
+          "fixedProblems": null,
+          "realActivity": "3個のサイコロを自由に置いて12を作る。",
+          "nextSkillId": "kazu.dice.hidden",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.twelve"
+          ],
+          "voicePrompt": "「別の組み合わせはある？」"
+        },
+        {
+          "skillId": "kazu.count",
+          "activityId": "kazu.count.play",
+          "menuId": "kazu.count",
+          "title": "いくつある？",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "count",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きめの積み木を机に並べ、1個ずつ動かしながら数える。",
+          "nextSkillId": "kazu.match",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.solo"
+          ],
+          "voicePrompt": "「最後に言った数は何だった？」"
+        },
+        {
+          "skillId": "kazu.match",
+          "activityId": "kazu.match.play",
+          "menuId": "kazu.match",
+          "title": "おなじかずをみつけよう",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "match",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木を2つのトレイに置き、並べ方を変えても同じ個数かを確かめる。",
+          "nextSkillId": "kazu.compare",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.count"
+          ],
+          "voicePrompt": "「場所が変わっても数は同じ？」"
+        },
+        {
+          "skillId": "kazu.compare",
+          "activityId": "kazu.compare.play",
+          "menuId": "kazu.compare",
+          "title": "どっちがおおい？",
+          "levels": [
+            2
+          ],
+          "route": "compare",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きさの違う積み木を1対1で並べて数を比べる。",
+          "nextSkillId": "kazu.compose",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.compare",
+            "kazu.match"
+          ],
+          "voicePrompt": "「大きさではなく、数で比べると？」"
+        },
+        {
+          "skillId": "kazu.compose",
+          "activityId": "kazu.compose.play",
+          "menuId": "kazu.compose",
+          "title": "いくつといくつ？",
+          "levels": [
+            3,
+            4
+          ],
+          "route": "compose",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙に5個または10個の枠を描いて、積み木で埋める。",
+          "nextSkillId": "kazu.change",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.sum",
+            "kazu.dice.complement",
+            "kazu.compare",
+            "kazu.shop"
+          ],
+          "voicePrompt": "「あといくつ置けばいっぱい？」"
+        },
+        {
+          "skillId": "kazu.change",
+          "activityId": "kazu.change.play",
+          "menuId": "kazu.change",
+          "title": "ふえた？へった？",
+          "levels": [
+            3,
+            5
+          ],
+          "route": "change",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木を追加したり、箱に隠したりして数の変化を考える。",
+          "nextSkillId": "kazu.dice.hidden",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.compose"
+          ],
+          "voicePrompt": "「何が変わった？」"
+        },
+        {
+          "skillId": "kazu.share",
+          "activityId": "kazu.share.play",
+          "menuId": "kazu.share",
+          "title": "おかしをわけよう",
+          "levels": [
+            3,
+            4
+          ],
+          "route": "share",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きな積み木をぬいぐるみに順番に1個ずつ配る。余ったら話し合う。",
+          "nextSkillId": "kazu.shop",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「みんな同じ数になった？」"
+        },
+        {
+          "skillId": "kazu.shop",
+          "activityId": "kazu.shop.play",
+          "menuId": "kazu.shop",
+          "title": "おかいものごっこ",
+          "levels": [
+            4,
+            5
+          ],
+          "route": "shop",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "家の安全な物でお店屋さんごっこ。頼まれた個数だけ集める。",
+          "nextSkillId": "kazu.compose",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.share"
+          ],
+          "voicePrompt": "「頼まれた数だけ入った？」"
+        },
+        {
+          "skillId": "kazu.dice.board",
+          "activityId": "kazu.dice.board.play",
+          "menuId": "kazu.dice",
+          "title": "サイコロすごろく",
+          "levels": [
+            3
+          ],
+          "route": "board",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙にマスを描き、サイコロの目だけコマを動かす。",
+          "nextSkillId": "kazu.dice.hidden",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「1回動かすと1マスだね」"
+        },
+        {
+          "skillId": "kazu.dice.hidden",
+          "activityId": "kazu.dice.hidden.play",
+          "menuId": "kazu.dice",
+          "title": "かくれたかず",
+          "levels": [
+            4
+          ],
+          "route": "hidden",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木の総数を確認し、一部を箱で隠して当てる。",
+          "nextSkillId": "kazu.dice.complement",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "kazu.dice.free12",
+            "kazu.change",
+            "kazu.dice.board"
+          ],
+          "voicePrompt": "「見えていないのは何個？」"
+        }
+      ],
+      "publication": "published-original",
+      "originalUrl": "https://kou-no1.github.io/kazu-no-tane/",
+      "sourceArchive": "kazu-no-tane-v1.2.0.zip"
+    },
+    {
+      "id": "measure",
+      "slug": "kuraberu-no-tane",
+      "name": "くらべるたね",
+      "animal": "うさぎ",
+      "subject": "量・比較",
+      "description": "おおきさ、ながさ、おもさ、みず。",
+      "pale": "#e0eedd",
+      "accent": "#366744",
+      "number": 2,
+      "version": "1.0.0",
+      "storageKey": "manabitane-mebae-measure-v1",
+      "launchPath": "apps/kuraberu-no-tane/index.html",
+      "cover": "assets/measure.webp",
+      "menuCount": 7,
+      "activities": [
+        {
+          "skillId": "measure.size",
+          "activityId": "measure.size.play",
+          "menuId": "measure.size",
+          "title": "おおきいのはどっち？",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "size",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "ちがう 大きさの 箱や 積み木を 用意し、たかさや はばを 比べます。",
+          "nextSkillId": "measure.length",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どこを くらべているの？」「したを そろえると どうなる？」"
+        },
+        {
+          "skillId": "measure.length",
+          "activityId": "measure.length.play",
+          "menuId": "measure.length",
+          "title": "ながさくらべ",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "length",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "安全なリボンや紙テープを2本用意し、端をずらして置きます。",
+          "nextSkillId": "measure.order",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "measure.size"
+          ],
+          "voicePrompt": "「どちらがながい？」「はしをそろえてみよう」"
+        },
+        {
+          "skillId": "measure.order",
+          "activityId": "measure.order.play",
+          "menuId": "measure.order",
+          "title": "じゅんばんにならべよう",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "order",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きさが異なる積み木や紙の短冊を3〜5個用意します。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "measure.length"
+          ],
+          "voicePrompt": "「いちばんちいさいのは？」「つぎはどれかな？」"
+        },
+        {
+          "skillId": "measure.weight",
+          "activityId": "measure.weight.play",
+          "menuId": "measure.weight",
+          "title": "おもさくらべ",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "weight",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "安全な家庭用てんびんやキッチンスケールで、見た目の違う物の重さを比べます。",
+          "nextSkillId": "measure.balance",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「大きいほうがいつも重いのかな？」「どうやって確かめる？」"
+        },
+        {
+          "skillId": "measure.balance",
+          "activityId": "measure.balance.play",
+          "menuId": "measure.balance",
+          "title": "てんびん・シーソー",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "balance",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大人と一緒に安全なてんびん玩具を使い、同じおもりを一つずつのせます。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "measure.weight"
+          ],
+          "voicePrompt": "「まっすぐにするには、どうすればいいかな？」"
+        },
+        {
+          "skillId": "measure.capacity",
+          "activityId": "measure.capacity.play",
+          "menuId": "measure.capacity",
+          "title": "みずをくらべよう",
+          "levels": [
+            3,
+            4
+          ],
+          "route": "capacity",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "濡れても安全な場所で、形の異なる容器に水を入れ、同じ形のコップへ移します。",
+          "nextSkillId": "measure.conserve",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「水面が高いほうが、いつも多いのかな？」"
+        },
+        {
+          "skillId": "measure.conserve",
+          "activityId": "measure.conserve.play",
+          "menuId": "measure.conserve",
+          "title": "かたちがかわっても？",
+          "levels": [
+            4,
+            5
+          ],
+          "route": "conserve",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙の丸を離して並べ直したり、安全な短い紙テープを曲げたり、水を別の容器へ移したりします。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "measure.capacity"
+          ],
+          "voicePrompt": "「形が変わったけれど、数や量は変わった？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "kuraberu-no-tane-v1.0.0.zip"
+    },
+    {
+      "id": "shape",
+      "slug": "katachi-no-tane",
+      "name": "かたちのたね",
+      "animal": "きつね",
+      "subject": "図形",
+      "description": "かたちを みつけて、つくってみよう。",
+      "pale": "#dfe9fc",
+      "accent": "#315a91",
+      "number": 3,
+      "version": "1.0.0",
+      "storageKey": "manabitane-mebae-shape-v1",
+      "launchPath": "apps/katachi-no-tane/index.html",
+      "cover": "assets/shape.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "shape.find",
+          "activityId": "shape.find.play",
+          "menuId": "shape.find",
+          "title": "おなじかたち",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "shape",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "丸や四角のふた、紙などを集めて、色や大きさが違っても同じ形か確かめましょう。",
+          "nextSkillId": "shape.tangram",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どんなところが おなじ？」"
+        },
+        {
+          "skillId": "shape.tangram",
+          "activityId": "shape.tangram.play",
+          "menuId": "shape.tangram",
+          "title": "かたちパズル",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "compose",
+          "generated": false,
+          "fixedProblems": 15,
+          "realActivity": "大人が安全に切った紙のピースを合わせ、すきまなく形を作りましょう。",
+          "nextSkillId": "space.rotate",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "shape.find"
+          ],
+          "voicePrompt": "「ほかの ならべかたも あるかな？」"
+        },
+        {
+          "skillId": "shape.dot",
+          "activityId": "shape.dot.play",
+          "menuId": "shape.dot",
+          "title": "てんをつなごう",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "dot",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "紙に点を描いて、見本と同じ線をつないでみましょう。",
+          "nextSkillId": "shape.copy",
+          "relatedSkills": [
+            "craft.dot"
+          ],
+          "previousSkillIds": [],
+          "voicePrompt": "「どの てんと どの てんを つなぐ？」"
+        },
+        {
+          "skillId": "shape.copy",
+          "activityId": "shape.copy.play",
+          "menuId": "shape.copy",
+          "title": "かたちをまねしよう",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "copy",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "マス目の紙に見本と同じ形を置いたり描いたりしましょう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "shape.dot"
+          ],
+          "voicePrompt": "「むきと ばしょは おなじかな？」"
+        },
+        {
+          "skillId": "shape.split",
+          "activityId": "shape.split.play",
+          "menuId": "shape.split",
+          "title": "かたちをわけよう",
+          "levels": [
+            3,
+            4
+          ],
+          "route": "split",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "大人が安全に紙の四角や三角を切り分け、分かれた形を確かめましょう。",
+          "nextSkillId": "shape.overlay",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「ここで きると どんな かたちになる？」"
+        },
+        {
+          "skillId": "shape.blocks",
+          "activityId": "shape.blocks.play",
+          "menuId": "shape.blocks",
+          "title": "つみきはいくつ？",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "blocks",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "大きめの積み木で建物を作り、下に隠れた積み木も数えましょう。",
+          "nextSkillId": "space.view",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「みえない つみきは どこに あるかな？」"
+        },
+        {
+          "skillId": "shape.overlay",
+          "activityId": "shape.overlay.play",
+          "menuId": "shape.overlay",
+          "title": "かたちをかさねよう",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "overlay",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "色の異なる透明なシートや紙を重ね、共通の部分の形を見ましょう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "shape.split"
+          ],
+          "voicePrompt": "「かさなった ところは どんな かたち？」"
+        },
+        {
+          "skillId": "shape.shadow",
+          "activityId": "shape.shadow.play",
+          "menuId": "shape.shadow",
+          "title": "かげとたいしょう",
+          "levels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "route": "shadow",
+          "generated": false,
+          "fixedProblems": 12,
+          "realActivity": "折り紙を半分に折って開き、左右の形を見比べましょう。平らな紙の影も大人と観察できます。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "space.reflect"
+          ],
+          "previousSkillIds": [],
+          "voicePrompt": "「せんから おなじ きょりかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "katachi-no-tane-v1.0.0.zip"
+    },
+    {
+      "id": "space",
+      "slug": "basho-no-tane",
+      "name": "ばしょのたね",
+      "animal": "ふくろう",
+      "subject": "位置・空間",
+      "description": "みぎ・ひだり、めいろ、たんけん。",
+      "pale": "#e6e0f7",
+      "accent": "#645096",
+      "number": 4,
+      "version": "0.1.0",
+      "storageKey": "manabitane-mebae-space-v1",
+      "launchPath": "apps/basho-no-tane/index.html",
+      "cover": "assets/space.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "space.lr",
+          "activityId": "space.lr.play",
+          "menuId": "space.lr",
+          "title": "みぎ・ひだり",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "space.lr",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "ぬいぐるみと同じ向きに立って、右手を見せ合おう。",
+          "nextSkillId": "space.position",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.position",
+          "activityId": "space.position.play",
+          "menuId": "space.position",
+          "title": "うえ・した・まえ・うしろ",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "space.position",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "箱とぬいぐるみを用意して、場所を言葉で伝え合おう。",
+          "nextSkillId": "space.map",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "space.lr"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.maze",
+          "activityId": "space.maze.play",
+          "menuId": "space.maze",
+          "title": "どうぶつのめいろ",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "space.maze",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙に道を描き、大きな積み木のコマを動かそう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "space.map"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.map",
+          "activityId": "space.map.play",
+          "menuId": "space.map",
+          "title": "ちいさなちず",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "space.map",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "部屋の安全な場所に目印を置き、地図ごっこをしよう。",
+          "nextSkillId": "space.maze",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "space.position"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.rotate",
+          "activityId": "space.rotate.play",
+          "menuId": "space.rotate",
+          "title": "くるっとまわそう",
+          "levels": [
+            3,
+            4
+          ],
+          "route": "space.rotate",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙の形を90度ずつ回して見比べよう。",
+          "nextSkillId": "space.reflect",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "shape.tangram"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.reflect",
+          "activityId": "space.reflect.play",
+          "menuId": "space.reflect",
+          "title": "かがみのなか",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "space.reflect",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙を折り、左右の同じ場所に印をつけよう。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "shape.shadow"
+          ],
+          "previousSkillIds": [
+            "space.rotate"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.view",
+          "activityId": "space.view.play",
+          "menuId": "space.view",
+          "title": "どこからみたの？",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "space.view",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木を前・右・上から眺めてみよう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "shape.blocks"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "space.memory",
+          "activityId": "space.memory.play",
+          "menuId": "space.memory",
+          "title": "どこにあった？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "space.memory",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きなカードを机に並べ、位置を覚えてから隠そう。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "logic.placeMemory"
+          ],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "mebae-04-08-v0.1.0.zip"
+    },
+    {
+      "id": "word",
+      "slug": "kotoba-no-tane",
+      "name": "ことばのたね",
+      "animal": "ことり",
+      "subject": "言葉",
+      "description": "えをみて、きいて、おはなししよう。",
+      "pale": "#fce3db",
+      "accent": "#a04e3d",
+      "number": 5,
+      "version": "0.1.0",
+      "storageKey": "manabitane-mebae-word-v1",
+      "launchPath": "apps/kotoba-no-tane/index.html",
+      "cover": "assets/word.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "word.picture",
+          "activityId": "word.picture.play",
+          "menuId": "word.picture",
+          "title": "えをみて ことばをえらぶ",
+          "levels": [
+            1,
+            2
+          ],
+          "route": "word.picture",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "家にある物の名前を、指さしながら話そう。",
+          "nextSkillId": "word.group",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.chain",
+          "activityId": "word.chain.play",
+          "menuId": "word.chain",
+          "title": "えしりとり",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "word.chain",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "絵カードを使って、最後の音から次の言葉を探そう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "word.sound"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.opposite",
+          "activityId": "word.opposite.play",
+          "menuId": "word.opposite",
+          "title": "はんたいのことば",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "word.opposite",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "長い物と短い物を並べて、反対の言葉を探そう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "word.group"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.group",
+          "activityId": "word.group.play",
+          "menuId": "word.group",
+          "title": "なかまのことば",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "word.group",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "食べ物・動物・道具のカードを仲間に分けよう。",
+          "nextSkillId": "word.opposite",
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "word.picture"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.sound",
+          "activityId": "word.sound.play",
+          "menuId": "word.sound",
+          "title": "ことばの おと",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "word.sound",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "言葉をゆっくり言いながら、音のまとまりを手拍子しよう。",
+          "nextSkillId": "word.chain",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.listen",
+          "activityId": "word.listen.play",
+          "menuId": "word.listen",
+          "title": "よくきいて えらぼう",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "word.listen",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "「赤い紙を取ってから箱に入れて」など、短いお願いを交代で伝えよう。",
+          "nextSkillId": "word.story",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.story",
+          "activityId": "word.story.play",
+          "menuId": "word.story",
+          "title": "おはなしをつなごう",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "word.story",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "今日あったことを絵にして、順に話そう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "word.listen"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "word.kana",
+          "activityId": "word.kana.play",
+          "menuId": "word.kana",
+          "title": "ひらがなとなかよし",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "word.kana",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "身の回りの文字を探し、どんな音か一緒に読もう。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "craft.kana"
+          ],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "mebae-04-08-v0.1.0.zip"
+    },
+    {
+      "id": "logic",
+      "slug": "hirameki-no-tane",
+      "name": "ひらめきのたね",
+      "animal": "りす",
+      "subject": "推理・記憶",
+      "description": "ちがいと きまりを みつけよう。",
+      "pale": "#fff2cb",
+      "accent": "#875516",
+      "number": 6,
+      "version": "0.1.0",
+      "storageKey": "manabitane-mebae-logic-v1",
+      "launchPath": "apps/hirameki-no-tane/index.html",
+      "cover": "assets/logic.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "logic.odd",
+          "activityId": "logic.odd.play",
+          "menuId": "logic.odd",
+          "title": "なかまはずれ",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "logic.odd",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "仲間分けの理由を話そう。違う理由も歓迎しよう。",
+          "nextSkillId": "logic.pattern",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.pattern",
+          "activityId": "logic.pattern.play",
+          "menuId": "logic.pattern",
+          "title": "つぎはなに？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "logic.pattern",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木を繰り返し並べ、次を予想しよう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "logic.odd"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.imageMemory",
+          "activityId": "logic.imageMemory.play",
+          "menuId": "logic.imageMemory",
+          "title": "なにがあった？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "logic.imageMemory",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "大きな物をトレイに置き、隠したあとに思い出そう。",
+          "nextSkillId": "logic.placeMemory",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.placeMemory",
+          "activityId": "logic.placeMemory.play",
+          "menuId": "logic.placeMemory",
+          "title": "どこにあった？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "logic.placeMemory",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "カードを並べ、置いた場所を思い出そう。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "space.memory"
+          ],
+          "previousSkillIds": [
+            "logic.imageMemory"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.conditionMaze",
+          "activityId": "logic.conditionMaze.play",
+          "menuId": "logic.conditionMaze",
+          "title": "やくそくめいろ",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "logic.conditionMaze",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "通る目印を決めて、紙の迷路で遊ぼう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.order",
+          "activityId": "logic.order.play",
+          "menuId": "logic.order",
+          "title": "だれがどこ？",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "logic.order",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "ぬいぐるみを並べ、前後の約束を一緒に決めよう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.replace",
+          "activityId": "logic.replace.play",
+          "menuId": "logic.replace",
+          "title": "しるしのきまり",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "logic.replace",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "絵を決めた記号に置き換えて、ひみつの手紙を作ろう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "logic.diff",
+          "activityId": "logic.diff.play",
+          "menuId": "logic.diff",
+          "title": "ちがいをみつけよう",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "route": "logic.diff",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "積み木の配置を一つ変えて、違いを探そう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "mebae-04-08-v0.1.0.zip"
+    },
+    {
+      "id": "life",
+      "slug": "kurashi-no-tane",
+      "name": "くらしのたね",
+      "animal": "はりねずみ",
+      "subject": "生活・自然",
+      "description": "きせつや くらしの ひみつを さがそう。",
+      "pale": "#ddefe6",
+      "accent": "#306f62",
+      "number": 7,
+      "version": "0.1.0",
+      "storageKey": "manabitane-mebae-life-v1",
+      "launchPath": "apps/kurashi-no-tane/index.html",
+      "cover": "assets/life.webp",
+      "menuCount": 8,
+      "activities": [
+        {
+          "skillId": "life.season",
+          "activityId": "life.season.play",
+          "menuId": "life.season",
+          "title": "きせつのずかん",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "route": "life.season",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "窓の外の植物や服装を見て、今の季節について話そう。",
+          "nextSkillId": "life.nature",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.nature",
+          "activityId": "life.nature.play",
+          "menuId": "life.nature",
+          "title": "いきものをみつけよう",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "life.nature",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "植物や生き物を離れて観察しよう。知らない物は触らず食べない。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "life.season"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.food",
+          "activityId": "life.food.play",
+          "menuId": "life.food",
+          "title": "たべもののひみつ",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "life.food",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "食事の材料や変化を、台所で大人と一緒に観察しよう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.work",
+          "activityId": "life.work.play",
+          "menuId": "life.work",
+          "title": "おしごととどうぐ",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "life.work",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "身近な仕事で使われる道具を探し、役割を話そう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.routine",
+          "activityId": "life.routine.play",
+          "menuId": "life.routine",
+          "title": "いちにちのじゅんばん",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "life.routine",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "家での支度の順番を、自分たちの暮らしに合わせて話そう。",
+          "nextSkillId": "life.clock",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.clock",
+          "activityId": "life.clock.play",
+          "menuId": "life.clock",
+          "title": "いまは どんなじかん？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "life.clock",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "時計の長い針と短い針を見比べよう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "life.routine"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.safety",
+          "activityId": "life.safety.play",
+          "menuId": "life.safety",
+          "title": "あんぜんなのはどっち？",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "life.safety",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "安全な場所で大人と話そう。道路や水辺では端末を操作しない。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "life.feeling",
+          "activityId": "life.feeling.play",
+          "menuId": "life.feeling",
+          "title": "どんなきもち？",
+          "levels": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "route": "life.feeling",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "同じ出来事でも違う気持ちになることを話し合おう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "mebae-04-08-v0.1.0.zip"
+    },
+    {
+      "id": "craft",
+      "slug": "teshigoto-no-tane",
+      "name": "てしごとのたね",
+      "animal": "ねこ",
+      "subject": "運筆・製作",
+      "description": "かいて、おって、もようを つくろう。",
+      "pale": "#f9dfe9",
+      "accent": "#9c466b",
+      "number": 8,
+      "version": "0.1.0",
+      "storageKey": "manabitane-mebae-craft-v1",
+      "launchPath": "apps/teshigoto-no-tane/index.html",
+      "cover": "assets/craft.webp",
+      "menuCount": 7,
+      "activities": [
+        {
+          "skillId": "craft.trace",
+          "activityId": "craft.trace.play",
+          "menuId": "craft.trace",
+          "title": "せんをなぞろう",
+          "levels": [
+            1,
+            2,
+            3
+          ],
+          "route": "craft.trace",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "太いクレヨンで紙の線をなぞろう。握り方を無理に直さない。",
+          "nextSkillId": "craft.dot",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.kana",
+          "activityId": "craft.kana.play",
+          "menuId": "craft.kana",
+          "title": "もじ・すうじのかたち",
+          "levels": [
+            2,
+            3
+          ],
+          "route": "craft.kana",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙に大きく文字を描こう。筆順の練習は「もじのたね」へ。",
+          "nextSkillId": null,
+          "relatedSkills": [
+            "word.kana"
+          ],
+          "previousSkillIds": [
+            "craft.dot"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.dot",
+          "activityId": "craft.dot.play",
+          "menuId": "craft.dot",
+          "title": "てんずけいをつくろう",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "craft.dot",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙に点を描き、線でつないで模様を作ろう。",
+          "nextSkillId": "craft.kana",
+          "relatedSkills": [
+            "shape.dot"
+          ],
+          "previousSkillIds": [
+            "craft.trace"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.fold",
+          "activityId": "craft.fold.play",
+          "menuId": "craft.fold",
+          "title": "おりがみのひみつ",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "craft.fold",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "紙を実際に折り、開いて折り目を見よう。",
+          "nextSkillId": "craft.cut",
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.cut",
+          "activityId": "craft.cut.play",
+          "menuId": "craft.cut",
+          "title": "きりがみ",
+          "levels": [
+            3,
+            4,
+            5
+          ],
+          "route": "craft.cut",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "切る道具は大人が管理し、年齢に合った安全な方法で一緒に行おう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [
+            "craft.fold"
+          ],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.thread",
+          "activityId": "craft.thread.play",
+          "menuId": "craft.thread",
+          "title": "ひもとおし",
+          "levels": [
+            2,
+            3,
+            4
+          ],
+          "route": "craft.thread",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "ひもや小部品は大人が管理し、首に巻かない・口に入れないよう見守ろう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        },
+        {
+          "skillId": "craft.pattern",
+          "activityId": "craft.pattern.play",
+          "menuId": "craft.pattern",
+          "title": "もようをつくろう",
+          "levels": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "route": "craft.pattern",
+          "generated": true,
+          "fixedProblems": null,
+          "realActivity": "スタンプや色紙で好きな模様を作ろう。",
+          "nextSkillId": null,
+          "relatedSkills": [],
+          "previousSkillIds": [],
+          "voicePrompt": "「どうして そう おもったの？」「ほかの やりかたも あるかな？」"
+        }
+      ],
+      "publication": "bundled-local",
+      "originalUrl": null,
+      "sourceArchive": "mebae-04-08-v0.1.0.zip"
+    }
+  ],
+  "menuCount": 62,
+  "activityCount": 69
+}

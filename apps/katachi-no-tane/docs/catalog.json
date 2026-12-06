@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "shape",
+  "moduleName": "かたちのたね",
+  "version": "1.0.0",
+  "phase": "3D",
+  "status": "release-candidate",
+  "repository": "Kou-no1/katachi-no-hoshi",
+  "candidateUrl": "https://manabitane.jp/katachi-no-hoshi/mebae/",
+  "published": false,
+  "activities": [
+    {
+      "skillId": "shape.find",
+      "activityId": "shape.find.play",
+      "title": "おなじかたち",
+      "levels": [
+        1,
+        2
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true,
+      "sourceUnit": "P01"
+    },
+    {
+      "skillId": "shape.tangram",
+      "activityId": "shape.tangram.play",
+      "title": "かたちパズル",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "fixedProblems": 15,
+      "generated": false,
+      "hasRealActivity": true,
+      "sourceUnit": "P05",
+      "additionalProblems": 3
+    },
+    {
+      "skillId": "shape.dot",
+      "activityId": "shape.dot.play",
+      "title": "てんをつなごう",
+      "levels": [
+        2,
+        3
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "shape.copy",
+      "activityId": "shape.copy.play",
+      "title": "かたちをまねしよう",
+      "levels": [
+        2,
+        3,
+        4
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "shape.split",
+      "activityId": "shape.split.play",
+      "title": "かたちをわけよう",
+      "levels": [
+        3,
+        4
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "shape.blocks",
+      "activityId": "shape.blocks.play",
+      "title": "つみきはいくつ？",
+      "levels": [
+        3,
+        4,
+        5
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "shape.overlay",
+      "activityId": "shape.overlay.play",
+      "title": "かたちをかさねよう",
+      "levels": [
+        3,
+        4,
+        5
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    },
+    {
+      "skillId": "shape.shadow",
+      "activityId": "shape.shadow.play",
+      "title": "かげとたいしょう",
+      "levels": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "fixedProblems": 12,
+      "generated": false,
+      "hasRealActivity": true
+    }
+  ],
+  "planned": [],
+  "launchPath": "mebae/",
+  "sourceCommit": "206ec884c420154048b41f1725ef754f145a6377"
+}

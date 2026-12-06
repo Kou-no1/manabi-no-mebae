@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "life",
+  "moduleName": "くらしのたね",
+  "version": "0.1.0",
+  "publication": "local-preview",
+  "activities": [
+    {
+      "skillId": "life.season",
+      "activityId": "life.season.play",
+      "title": "きせつのずかん",
+      "levelMin": 1,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "窓の外の植物や服装を見て、今の季節について話そう。"
+    },
+    {
+      "skillId": "life.nature",
+      "activityId": "life.nature.play",
+      "title": "いきものをみつけよう",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "植物や生き物を離れて観察しよう。知らない物は触らず食べない。"
+    },
+    {
+      "skillId": "life.food",
+      "activityId": "life.food.play",
+      "title": "たべもののひみつ",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "食事の材料や変化を、台所で大人と一緒に観察しよう。"
+    },
+    {
+      "skillId": "life.work",
+      "activityId": "life.work.play",
+      "title": "おしごととどうぐ",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "身近な仕事で使われる道具を探し、役割を話そう。"
+    },
+    {
+      "skillId": "life.routine",
+      "activityId": "life.routine.play",
+      "title": "いちにちのじゅんばん",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "家での支度の順番を、自分たちの暮らしに合わせて話そう。"
+    },
+    {
+      "skillId": "life.clock",
+      "activityId": "life.clock.play",
+      "title": "いまは どんなじかん？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "時計の長い針と短い針を見比べよう。"
+    },
+    {
+      "skillId": "life.safety",
+      "activityId": "life.safety.play",
+      "title": "あんぜんなのはどっち？",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "安全な場所で大人と話そう。道路や水辺では端末を操作しない。"
+    },
+    {
+      "skillId": "life.feeling",
+      "activityId": "life.feeling.play",
+      "title": "どんなきもち？",
+      "levelMin": 2,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "同じ出来事でも違う気持ちになることを話し合おう。"
+    }
+  ]
+}

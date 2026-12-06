@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "craft",
+  "moduleName": "てしごとのたね",
+  "version": "0.1.0",
+  "publication": "local-preview",
+  "activities": [
+    {
+      "skillId": "craft.trace",
+      "activityId": "craft.trace.play",
+      "title": "せんをなぞろう",
+      "levelMin": 1,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "太いクレヨンで紙の線をなぞろう。握り方を無理に直さない。"
+    },
+    {
+      "skillId": "craft.kana",
+      "activityId": "craft.kana.play",
+      "title": "もじ・すうじのかたち",
+      "levelMin": 2,
+      "levelMax": 3,
+      "generated": true,
+      "realActivity": "紙に大きく文字を描こう。筆順の練習は「もじのたね」へ。"
+    },
+    {
+      "skillId": "craft.dot",
+      "activityId": "craft.dot.play",
+      "title": "てんずけいをつくろう",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "紙に点を描き、線でつないで模様を作ろう。"
+    },
+    {
+      "skillId": "craft.fold",
+      "activityId": "craft.fold.play",
+      "title": "おりがみのひみつ",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "紙を実際に折り、開いて折り目を見よう。"
+    },
+    {
+      "skillId": "craft.cut",
+      "activityId": "craft.cut.play",
+      "title": "きりがみ",
+      "levelMin": 3,
+      "levelMax": 5,
+      "generated": true,
+      "realActivity": "切る道具は大人が管理し、年齢に合った安全な方法で一緒に行おう。"
+    },
+    {
+      "skillId": "craft.thread",
+      "activityId": "craft.thread.play",
+      "title": "ひもとおし",
+      "levelMin": 2,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "ひもや小部品は大人が管理し、首に巻かない・口に入れないよう見守ろう。"
+    },
+    {
+      "skillId": "craft.pattern",
+      "activityId": "craft.pattern.play",
+      "title": "もようをつくろう",
+      "levelMin": 1,
+      "levelMax": 4,
+      "generated": true,
+      "realActivity": "スタンプや色紙で好きな模様を作ろう。"
+    }
+  ]
+}
